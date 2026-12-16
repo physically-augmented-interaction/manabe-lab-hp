@@ -1,0 +1,47 @@
+---
+title: "SCF2026にて，デモ発表を行いました（M1沖）"
+description: "2026年12月6日〜8日に東京大学で開催されたSCF2026にM1の沖が参加し，デモ発表を行いました。"
+pubDate: "2026-12-16T12:00:00.000Z"
+tags: ['学生報告', '研究成果']
+heroImage: "./images/post-2026-12-16/3.jpg"
+---
+import { Image } from "astro:assets";
+import Grid from "../../components/Grid.astro";
+
+import Image1 from './images/post-2026-12-16/1.png';
+import Image2 from './images/post-2026-12-16/2.jpg';
+import Image3 from './images/post-2026-12-16/3.jpg';
+import Image4 from './images/post-2026-12-16/4.jpg';
+
+B4の山岡です．
+2026年12月6日から8日にかけて東京大学で開催された国際会議「SCF2026」にて，M1の沖さんがデモ発表を行いました．
+私は，今年度から本研究室に留学しているM1のマテオとともに，研究発表の聴講やデモの見学を行いました．
+沖さんのデモでは，3Dプリンタと導電性転写箔を用いた電子配線印刷において，狭ピッチの配線形成の安定性向上を図る手法が紹介されました．
+特に，どの程度狭いピッチの配線を形成できるかという点に多くの関心が寄せられました．また，来場者からは早期のオープンソース化を望む声もあり，本技術への期待の高さがうかがえました． 
+
+<Grid>
+<Image alt="発表中の様子1" src={Image1} />
+<Image alt="発表中の様子2" src={Image2} />
+</Grid>
+
+今回が初めての国際会議への参加でしたが，第一線で活躍する研究者との交流や，レベルの高い研究発表に触れることができ，非常に良い刺激となりました．
+今回得られた経験を，今後の研究活動にも生かしていきたいと思います．
+
+発表した内容は以下の通りです．
+
+- Ryoma Oki, Hiroyuki Manabe, "[Hybrid Additive and Subtractive Circuit Fabrication with an FDM 3D Printer and Conductive Transfer Foil](https://dl.acm.org/doi/10.1145/3828643.3858024)". In Adjunct Proceedings of the 11th ACM Symposium on Computational Fabrication (SCF Adjunct '26), No.11, pp. 1-3, 2026. (demo paper)
+
+## 研究概要
+
+## Hybrid Additive and Subtractive Circuit Fabrication with an FDM 3D Printer and Conductive Transfer Foil
+
+3Dプリンタと導電性転写箔を用いることで，専用の装置を必要とせずに電子配線を形成できます．しかし，従来手法では，配線ピッチを狭めると短絡やブラッシングによる断線が発生しやすいという課題がありました．そこで本研究では，転写と導電層の除去を組み合わせた配線形成手法を提案します．提案手法では，導電層を面状に転写した後，加熱した先端の細いノズルを用いて配線間の導電層を除去することで，隣接する配線を電気的に分離します．これにより，転写時に配線間の狭い隙間を形成する必要がなくなります．評価実験では，0.65 mmピッチにおける配線形成の成功率が従来手法の54.3%から100%に向上し，提案手法によって狭ピッチの配線形成の安定性が向上することを示しました． 
+
+### おまけ
+最終日には，名代宇奈ととで「ビックリ重」を食べました．
+ボリュームのあるメニューでしたが，余裕で完食し，その後にはおでんも注文しました．
+マテオにとっては初めてのおでんだったそうで，特にこんにゃくの独特な食感に戸惑っていたのが印象的でした．
+
+<Grid>
+<Image alt="4人でうな重を食べる様子" src={Image4} />
+</Grid>
